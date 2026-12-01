@@ -7,7 +7,7 @@ service:
   port: 7050
 
 image:
-  repository: flowcommerce/apibuilder-js-generator
+  repository: 479720515435.dkr.ecr.us-east-1.amazonaws.com/flowcommerce/apibuilder-js-generator
 
 resources:
   limits:
